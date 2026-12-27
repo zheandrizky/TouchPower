@@ -172,8 +172,8 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
-                android:lineSpacingExtra="2dp"
-                android:text="@string/quick_settings_coming_soon"
+                android:lineSpacingExtra="6dp"
+                android:text="@string/quick_settings_steps"
                 android:textColor="@color/color_text_secondary"
                 android:textSize="14sp" />
         </LinearLayout>

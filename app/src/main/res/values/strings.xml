@@ -14,7 +14,11 @@
     <string name="enable_service_title">Enable the Accessibility Service</string>
     <string name="enable_service_steps">1. Tap “Open Accessibility Settings”.\n2. Open Installed apps (or Downloaded apps) and select TouchPower.\n3. Turn on the TouchPower service and confirm.\n4. Return to TouchPower. The status updates automatically.</string>
     <string name="quick_settings_title">Quick Settings</string>
-    <string name="quick_settings_coming_soon">The TouchPower Quick Settings tile is not available yet. Setup instructions will appear here once the tile is added.</string>
+    <string name="quick_settings_steps">1. Open the Quick Settings panel.\n2. Tap Edit tiles (pencil icon).\n3. Find TouchPower and add it to your tiles.\n4. Tap the tile to open the power menu.</string>
+    <string name="tile_label">TouchPower</string>
+    <string name="tile_subtitle_ready">Ready</string>
+    <string name="tile_subtitle_unavailable">Service off</string>
+    <string name="tile_service_unavailable">Enable the TouchPower Accessibility Service first.</string>
     <string name="version_format">Version %1$s</string>
     <string name="unknown_version">unknown</string>
     <string name="accessibility_settings_unavailable">Unable to open Accessibility Settings on this device.</string>

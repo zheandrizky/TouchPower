@@ -1,7 +1,9 @@
 package id.zheandrizky.touchpower
 
 import android.accessibilityservice.AccessibilityService
+import android.content.ComponentName
 import android.content.Intent
+import android.service.quicksettings.TileService
 import android.util.Log
 import android.view.accessibility.AccessibilityEvent
 
@@ -10,6 +12,7 @@ class TouchPowerAccessibilityService : AccessibilityService() {
     override fun onServiceConnected() {
         super.onServiceConnected()
         instance = this
+        notifyTileStateChanged()
     }
 
     override fun onAccessibilityEvent(event: AccessibilityEvent?) {
@@ -41,7 +44,15 @@ class TouchPowerAccessibilityService : AccessibilityService() {
     private fun clearInstance() {
         if (instance === this) {
             instance = null
+            notifyTileStateChanged()
         }
+    }
+
+    private fun notifyTileStateChanged() {
+        TileService.requestListeningState(
+            applicationContext,
+            ComponentName(this, TouchPowerTileService::class.java)
+        )
     }
 
     companion object {
