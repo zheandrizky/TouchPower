@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.TouchPower" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/color_background</item>
+        <item name="android:colorAccent">@color/color_accent</item>
+        <item name="android:statusBarColor">@color/color_background</item>
+        <item name="android:navigationBarColor">@color/color_background</item>
+    </style>
+</resources>

@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">TouchPower</string>
+    <string name="app_description">Access the Android power menu without using your physical power button.</string>
+    <string name="accessibility_service_title">Accessibility Service</string>
+    <string name="status_enabled">Enabled</string>
+    <string name="status_disabled">Disabled</string>
+    <string name="service_status_enabled_detail">TouchPower has access to the Accessibility Service.</string>
+    <string name="service_status_disabled_detail">The service is off. Enable it so TouchPower can show the native power menu.</string>
+    <string name="open_accessibility_settings">Open Accessibility Settings</string>
+    <string name="enable_service_title">Enable the Accessibility Service</string>
+    <string name="enable_service_steps">1. Tap “Open Accessibility Settings”.\n2. Open Installed apps (or Downloaded apps) and select TouchPower.\n3. Turn on the TouchPower service and confirm.\n4. Return to TouchPower. The status updates automatically.</string>
+    <string name="quick_settings_title">Quick Settings</string>
+    <string name="quick_settings_coming_soon">The TouchPower Quick Settings tile is not available yet. Setup instructions will appear here once the tile is added.</string>
+    <string name="version_format">Version %1$s</string>
+    <string name="unknown_version">unknown</string>
+    <string name="accessibility_settings_unavailable">Unable to open Accessibility Settings on this device.</string>
+</resources>
