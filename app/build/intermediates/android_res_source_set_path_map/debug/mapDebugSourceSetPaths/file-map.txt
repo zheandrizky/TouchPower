@@ -1,8 +1,0 @@
-id.zheandrizky.touchpower.app-pngs-0 C:\Users\Zheand\AndroidProjects\TouchPower\app\build\generated\res\pngs\debug
-id.zheandrizky.touchpower.app-updated_navigation_xml-1 C:\Users\Zheand\AndroidProjects\TouchPower\app\build\generated\updated_navigation_xml\debug
-id.zheandrizky.touchpower.app-packageDebugResources-2 C:\Users\Zheand\AndroidProjects\TouchPower\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
-id.zheandrizky.touchpower.app-packageDebugResources-3 C:\Users\Zheand\AndroidProjects\TouchPower\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
-id.zheandrizky.touchpower.app-debug-4 C:\Users\Zheand\AndroidProjects\TouchPower\app\build\intermediates\merged_res\debug\mergeDebugResources
-id.zheandrizky.touchpower.app-debug-5 C:\Users\Zheand\AndroidProjects\TouchPower\app\src\debug\res
-id.zheandrizky.touchpower.app-main-6 C:\Users\Zheand\AndroidProjects\TouchPower\app\src\main\res
-gradleHome-0 C:\Users\Zheand\.gradle
