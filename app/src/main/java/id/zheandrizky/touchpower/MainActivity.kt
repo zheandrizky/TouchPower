@@ -17,6 +17,7 @@ class MainActivity : Activity() {
     private lateinit var statusDot: View
     private lateinit var serviceStatusText: TextView
     private lateinit var serviceStatusDetail: TextView
+    private lateinit var openPowerMenuButton: Button
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -25,9 +26,13 @@ class MainActivity : Activity() {
         statusDot = findViewById(R.id.viewStatusDot)
         serviceStatusText = findViewById(R.id.tvServiceStatus)
         serviceStatusDetail = findViewById(R.id.tvServiceStatusDetail)
+        openPowerMenuButton = findViewById(R.id.btnOpenPowerMenu)
 
         findViewById<Button>(R.id.btnOpenAccessibilitySettings).setOnClickListener {
             openAccessibilitySettings()
+        }
+        openPowerMenuButton.setOnClickListener {
+            openPowerMenu()
         }
 
         findViewById<TextView>(R.id.tvVersion).text =
@@ -41,6 +46,7 @@ class MainActivity : Activity() {
 
     private fun updateServiceStatus() {
         val enabled = AccessibilityServiceStatus.isEnabled(this)
+        val connected = TouchPowerAccessibilityService.isConnected
         val statusColor = getColor(
             if (enabled) R.color.color_status_enabled else R.color.color_status_disabled
         )
@@ -51,9 +57,22 @@ class MainActivity : Activity() {
         serviceStatusText.setTextColor(statusColor)
         statusDot.backgroundTintList = ColorStateList.valueOf(statusColor)
         serviceStatusDetail.setText(
-            if (enabled) R.string.service_status_enabled_detail
-            else R.string.service_status_disabled_detail
+            when {
+                !enabled -> R.string.service_status_disabled_detail
+                connected -> R.string.service_status_enabled_detail
+                else -> R.string.service_status_enabled_not_connected_detail
+            }
         )
+
+        openPowerMenuButton.isEnabled = enabled && connected
+    }
+
+    private fun openPowerMenu() {
+        if (TouchPowerAccessibilityService.requestPowerMenu()) {
+            return
+        }
+        Toast.makeText(this, R.string.power_menu_failed, Toast.LENGTH_LONG).show()
+        updateServiceStatus()
     }
 
     private fun openAccessibilitySettings() {
